@@ -1,0 +1,38 @@
+public class Main
+{
+	public static void main(String[] args) {
+	    
+	    //for funciona com (valor_de_inicio,ate_onde_vai,incremento)
+	    for (int i = 0; i < 5; i++) {
+            System.out.println(i);
+        }
+        
+        //fiz isso para gerar um espaço entre os dois exemplos
+        System.out.println("");
+        
+        //Calcula a soma dos numeros de 1 à 5
+        int sum = 0;
+        for (int j = 1; j <= 5; j++) {
+            sum = sum + j;
+        }
+        System.out.println("Sum is " + sum);
+        
+        
+         System.out.println("");
+         
+        //Também é possível colocar um loop dentro de outro loop. Isso é chamado de loop aninhado .
+        
+        // Outer loop
+        for (int z = 1; z <= 2; z++) {
+            System.out.println("Outer: " + z); // Executes 2 times
+  
+            // Inner loop
+            for (int y = 1; y <= 3; y++) {
+                System.out.println(" Inner: " + y); // Executes 6 times (2 * 3)
+            }
+        } 
+
+
+	}
+}
+

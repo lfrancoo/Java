@@ -1,0 +1,27 @@
+public class Main {
+  public static void main(String[] args) {
+      
+        // O método pode ser usado para encontrar o maior valor de x e y : Math.max(x, y)
+        int maior = Math.max(5, 10); // Armazena o valor retornado por Math.max
+        System.out.println(maior);   // Imprime o valor (que será 10)
+        
+        //O método pode ser usado para encontrar o menor valor de x e y :Math.min(x,y)
+        int menor = Math.min(5,10);
+        System.out.println(menor); 
+        
+        //O método retorna a raiz quadrada de x :Math.sqrt(x)
+        double raiz = Math.sqrt(64);
+        System.out.println(raiz);
+        
+        //O método retorna o valor absoluto (positivo) de x :Math.abs(x)
+        double positivo = Math.abs(-4.7);
+        System.out.println(positivo);
+        
+        //Math.random()retorna um número aleatório entre 0,0 (inclusive) e 1,0 (exclusivo):
+        double aleatorio = Math.random();
+        System.out.println(aleatorio);
+        
+        int aleatorio1 = (int)(Math.random() * 101);  // 0 to 100
+         System.out.println(aleatorio1);
+  }
+}

@@ -1,0 +1,32 @@
+// Estudo Java 
+// Primeiros Códigos e Entedimento
+
+public class Main {
+    public static void main(String[] args) {
+        //método principal
+        
+        System.out.println("Hello World!");
+        //método de print de algo
+        
+        
+        String firstName = "Lucas ";
+        String lastName = "Franco";
+        String fullName = firstName+lastName;
+        // para strings o "+" serve para concatenação de variáveis ou para combinação de um texto a uma variável
+        
+        System.out.println("My name is " + fullName);
+        
+        final int myAge = 18;
+        System.out.println("I have " + myAge + " years old");
+        
+        int x = 5,y = 6,z = x + y;
+        //declaração de vriáveis do mesmo tipo podem estar na mesma linha
+        
+        System.out.println("Sum = " + z);
+        //para valores numéricos o "+" é o operador matemático comum
+        
+        //Palavras reservadas (como palavras-chave Java, como int ou boolean) não podem ser usadas como nomes de variáveis
+  
+
+    }
+}

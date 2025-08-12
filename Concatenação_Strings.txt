@@ -1,0 +1,15 @@
+public class Main {
+  public static void main(String[] args) {
+      
+        //O +operador pode ser usado entre strings para combiná-las. Isso é chamado de concatenação :
+        String firstName = "John";
+        String lastName = "Doe";
+        System.out.println(firstName + " " + lastName);
+        //Observe que adicionamos um texto vazio (" ") para criar um espaço entre firstName e lastName na impressão.
+        
+        //Também pode usar o concat()método para concatenar duas strings:
+        String firstName1 = "John ";
+        String lastName1 = "Doe";
+        System.out.println(firstName1.concat(lastName1));
+    }
+}

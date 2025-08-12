@@ -1,0 +1,12 @@
+public class Main
+{
+	public static void main(String[] args) {
+		//Por exemplo, você pode usar um operador de comparação , como o operador maior que ( >), para descobrir se uma expressão (ou uma variável) é verdadeira ou falsa:
+		int x = 10;
+        int y = 9;
+        System.out.println(x > y); // returns true, because 10 is higher than 9
+        
+        //Mais simples ainda:
+        System.out.println(10 > 9); // returns true, because 10 is higher than 9
+	}
+}

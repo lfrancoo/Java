@@ -1,0 +1,17 @@
+public class Main {
+  public static void main(String[] args) {
+      
+        //O comprimento de uma string pode ser encontrado com o length()método:      
+        String txtex = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+        System.out.println("The length of the txt string is: " + txtex.length());
+        
+        String txt = "Hello World";
+        System.out.println(txt.toUpperCase());   // Outputs "HELLO WORLD"
+        System.out.println(txt.toLowerCase());   // Outputs "hello world"
+        
+        //O indexOf()método retorna o índice (a posição) da primeira ocorrência de um texto especificado em uma string (incluindo espaços em branco):
+        String txt1 = "Please locate where 'locate' occurs!";
+        System.out.println(txt1.indexOf("locate")); // Outputs 7
+        //Este comando imprime 7 no console, pois é a posição onde a palavra "locate" aparece pela primeira vez na string.
+    }
+}

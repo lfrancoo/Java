@@ -1,0 +1,8 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in); // cria o leitor de entrada
+
+        System.out.print("Digite um número entre 1 e 7: "); // escreve
+        int variavel = scanner.nextInt(); // lê um número inteiro e armazena na variável "numero"
